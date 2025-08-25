@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Registration Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    padding: 20px;
+  }
+  .form-container {
+    background: white;
+    max-width: 700px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+  }
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+  }
+  input[type="text"], input[type="date"] {
+    padding: 8px;
+    margin-top: 6px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }
+  .name-group, .birth-group, .civil-status-group, .gender-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 10px;
+  }
+  .name-group label, .birth-group label {
+    width: 90px;
+    margin: 0;
+  }
+  .name-group input[type="text"], .birth-group input[type="text"] {
+    flex: 1;
+  }
+  .civil-status-group label, .gender-group label {
+    margin-right: 15px;
+    font-weight: normal;
+  }
+  .checkbox-group {
+    margin-top: 15px;
+  }
+  .checkbox-group label {
+    margin-right: 20px;
+    font-weight: normal;
+  }
+  button {
+    margin-top: 30px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  button:hover {
+    background-color: #45a049;
+  }
+</style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Registration Form</h2>
+
+    <form action="page3.html" method="POST">
+      <div class="name-group">
+        <label for="lastname">Last Name:</label>
+        <input type="text" id="lastname" name="lastname" required placeholder="Last Name" />
+      </div>
+      <div>
+        <label for="firstname">First Name:</label>
+        <input type="text" id="firstname" name="firstname" required placeholder="First Name" />
+      </div>
+        <div>
+        <label for="M.I">M.I</label>
+        <input type="text" id="M.I" name="M.I" style="width:60px" placeholder="M.I" />
+      </div>
+
+      <label for="address">Address:</label>
+      <input type="text" id="address" name="address" required placeholder="Enter your address" />
+
+      <div class="birth-group">
+        <label for="birthdate">Birthdate:</label>
+      </div>
+      <div>
+        <input type="date" id="birthdate" name="birthdate" required />
+
+        <label for="birthplace">Birthplace:</label>
+        <input type="text" id="birthplace" name="birthplace" required placeholder="Birthplace" />
+      </div>
+
+      <div class="civil-status-group">
+        <label>Civil Status:</label>
+        <label><input type="radio" name="civil_status" value="Single" required /> S</label>
+        <label><input type="radio" name="civil_status" value="Married" /> M</label>
+        <label><input type="radio" name="civil_status" value="Widowed" /> W</label>
+        <label><input type="radio" name="civil_status" value="Divorced" /> D</label>
+        <label><input type="radio" name="civil_status" value="Separated" /> S</label>
+      </div>
+
+      <div class="gender-group">
+        <label>Gender:</label>
+        <label><input type="radio" name="gender" value="Male" required /> M</label>
+        <label><input type="radio" name="gender" value="Female" /> F</label>
+      </div>
+
+      <div class="checkbox-group">
+        <label>Skills:</label><br />
+        <label><input type="text" name="skills" value=" " /> Skill 1</label>
+        <label><input type="text" name="skills" value=" " /> Skill 2</label>
+        <label><input type="text" name="skills" value=" " /> Skill 3</label>
+        <label><input type="text" name="skills" value=" " /> Skill 4</label>
+      </div>
+
+      <button type="submit">Next</button>
+    </form>
+  </div>
+</body>
+</html>

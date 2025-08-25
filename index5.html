@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scouts Club Program - Services</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: #f3f5e4;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background: #2e7d32;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 26px;
+        font-weight: bold;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .services-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+    .service-card {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+        transition: 0.3s ease;
+        cursor: pointer;
+    }
+    .service-card:hover {
+        transform: scale(1.05);
+    }
+    .service-card img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+    .service-info {
+        padding: 15px;
+    }
+    .service-info h3 {
+        margin: 0;
+        font-size: 18px;
+        color: #2e7d32;
+    }
+    .service-info p {
+        margin: 8px 0;
+        font-size: 14px;
+        color: #666;
+    }
+    .service-btn {
+        display: inline-block;
+        padding: 8px 12px;
+        margin-top: 10px;
+        background: #2e7d32;
+        color: white;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 14px;
+    }
+    .service-btn:hover {
+        background: #1b5e20;
+    }
+</style>
+</head>
+<body>
+
+<header>🌲 Scouts Club Program Services 🌲</header>
+
+<div class="services-container">
+    <div class="service-card" onclick="viewService('Camping & Outdoor Survival')">
+        <img src="https://picsum.photos/400/200?random=31" alt="Camping">
+        <div class="service-info">
+            <h3>Camping & Outdoor Survival</h3>
+            <p>Learn essential camping skills and survival techniques in nature.</p>
+            <a href="#" class="service-btn">Learn More</a>
+        </div>
+    </div>
+
+    <div class="service-card" onclick="viewService('First Aid Training')">
+        <img src="https://picsum.photos/400/200?random=32" alt="First Aid">
+        <div class="service-info">
+            <h3>First Aid Training</h3>
+            <p>Get certified in basic first aid and emergency response skills.</p>
+            <a href="#" class="service-btn">Learn More</a>
+        </div>
+    </div>
+
+    <div class="service-card" onclick="viewService('Community Service Projects')">
+        <img src="https://picsum.photos/400/200?random=33" alt="Community Service">
+        <div class="service-info">
+            <h3>Community Service Projects</h3>
+            <p>Participate in activities that help improve our school and community.</p>
+            <a href="#" class="service-btn">Learn More</a>
+        </div>
+    </div>
+
+    <div class="service-card" onclick="viewService('Environmental Conservation')">
+        <img src="https://picsum.photos/400/200?random=34" alt="Conservation">
+        <div class="service-info">
+            <h3>Environmental Conservation</h3>
+            <p>Join tree planting, recycling drives, and other eco-friendly activities.</p>
+            <a href="#" class="service-btn">Learn More</a>
+        </div>
+    </div>
+</div>
+
+<h2><a href="index.html">Return</a></h2>
+</body>
+</html>
